@@ -1,5 +1,5 @@
 
-# Android-Retro-Calculator-created-using-AI
+# Android-Retro-Calculator-built-using-AI
 
 This was a proof of concept to see well AI builds an Android APP (APK)
 
